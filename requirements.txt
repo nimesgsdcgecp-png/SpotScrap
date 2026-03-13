@@ -1,0 +1,4 @@
+streamlit
+playwright
+beautifulsoup4
+yt-dlp
